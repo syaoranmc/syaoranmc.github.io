@@ -1,9 +1,9 @@
-# Giai đoạn bắt đầu với sáng tạo
+# The Beginning of Content Creation
 
-Khoảng tháng 11 năm 2020, SyaoRan bắt đầu làm nội dung Minecraft trên YouTube. Đây là lần đầu tiên SyaoRan thử trở thành một nhà sáng tạo nội dung, tự làm video và đăng tải lên kênh của mình. Khi đó, mọi thứ vẫn còn khá mới mẻ, từ việc nghĩ ra nội dung cho đến cách thực hiện một video hoàn chỉnh.
+Around November 2020, SyaoRan started making Minecraft videos on YouTube. It was the first time SyaoRan had tried creating content, making videos independently and uploading them to a personal channel. Almost everything was still new, from coming up with video ideas to putting a complete video together.
 
-Những video đầu tiên chưa thực sự tốt. Nội dung còn đơn giản, chưa có nhiều điểm thú vị và cũng chưa đủ hấp dẫn để thu hút người xem. SyaoRan khi ấy vẫn chưa có nhiều kinh nghiệm nên việc làm ra những video như mong muốn không hề dễ dàng. Dù đã thử duy trì kênh, kết quả vẫn không có nhiều thay đổi.
+The first videos were not particularly good. The content was quite simple and did not have many interesting elements to keep viewers engaged. SyaoRan did not have much experience at the time, so making videos that matched those early expectations was difficult. Although there was an attempt to keep the channel going, the results did not change much.
 
-Sau một thời gian, SyaoRan bắt đầu cảm thấy nản vì không thấy được thành quả từ việc làm nội dung. Việc tiếp tục làm video dần mất đi động lực ban đầu, và cuối cùng SyaoRan quyết định bỏ kênh YouTube. Thời điểm chính xác việc này xảy ra hiện không còn được nhớ rõ.
+After a while, SyaoRan became discouraged by the lack of progress. Making videos gradually lost its initial appeal, and SyaoRan eventually decided to leave YouTube and abandon the channel. The exact date when the channel became inactive is no longer remembered.
 
-Dù giai đoạn này không kéo dài và cũng chưa tạo được kết quả đáng kể, đây vẫn là lần đầu tiên SyaoRan bước vào việc sáng tạo nội dung Minecraft trên YouTube.
+Although this period did not last long and the channel did not achieve any significant results, it was SyaoRan's first experience creating Minecraft content on YouTube.
