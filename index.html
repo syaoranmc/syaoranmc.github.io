@@ -12,7 +12,7 @@ a{color:inherit;text-decoration:none}.wrap{width:min(960px,calc(100% - 36px));ma
 header{position:sticky;top:0;background:#0a0a0aee;border-bottom:1px solid var(--line);z-index:5}
 nav{min-height:66px;display:flex;align-items:center;gap:22px}.brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:.08em;margin-right:auto}
 .brand img{width:28px;height:28px;object-fit:contain}nav a:not(.brand){font-size:13px;color:var(--muted)}nav a:hover{color:white}
-.lang{display:flex;border:1px solid var(--line);border-radius:20px;padding:3px}.lang button{background:none;border:0;color:var(--muted);padding:4px 8px;border-radius:16px;font-size:11px}.lang button[aria-pressed=true]{background:#eee;color:#111}
+.language{margin-left:auto;position:relative}.language select{appearance:none;background:#121212;color:#eee;border:1px solid var(--line);border-radius:8px;padding:9px 30px 9px 11px;font:13px system-ui;cursor:pointer;max-width:155px}.language:after{content:"⌄";position:absolute;right:11px;top:6px;color:#aaa;pointer-events:none}#google_translate_element{display:none!important}.goog-te-banner-frame,.skiptranslate{display:none!important}body{top:0!important}
 main{padding-bottom:30px}.intro{padding:76px 0 54px;border-bottom:1px solid var(--line)}.eyebrow{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
 h1{font-size:clamp(36px,7vw,58px);line-height:1.08;letter-spacing:-.045em;margin:12px 0} .intro p{max-width:660px;color:var(--muted);margin:0}
 section{padding:43px 0;border-bottom:1px solid var(--line)}h2{font-size:23px;letter-spacing:-.02em;margin:0 0 7px}section>div>p{color:var(--muted);margin:0 0 20px;font-size:14px}
@@ -25,7 +25,7 @@ footer{padding:25px 0 35px;color:var(--muted);font-size:12px;display:flex;justif
 <header><nav class="wrap">
 <a class="brand" href="/"><img src="logo_srmc.png" alt=""><span>SyaoRanMC</span></a>
 <a href="#channels" data-t="navChannels">Channels</a><a href="#music" data-t="navMusic">Music</a><a href="#minecraft" data-t="navMinecraft">Minecraft</a><a href="#software" data-t="navSoftware">Software</a><a href="#contact" data-t="navContact">Contact</a>
-<div class="lang"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="vi" aria-pressed="false">VI</button></div>
+<div class="language"><select id="languageSelect" aria-label="Language"><option value="">Language</option><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="af">Afrikaans</option><option value="sq">Albanian</option><option value="am">Amharic</option><option value="ar">العربية</option><option value="hy">Armenian</option><option value="az">Azerbaijani</option><option value="eu">Basque</option><option value="be">Belarusian</option><option value="bn">বাংলা</option><option value="bs">Bosnian</option><option value="bg">Български</option><option value="ca">Català</option><option value="ceb">Cebuano</option><option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="co">Corsican</option><option value="hr">Hrvatski</option><option value="cs">Čeština</option><option value="da">Dansk</option><option value="nl">Nederlands</option><option value="eo">Esperanto</option><option value="et">Eesti</option><option value="fi">Suomi</option><option value="fr">Français</option><option value="fy">Frisian</option><option value="gl">Galego</option><option value="ka">ქართული</option><option value="de">Deutsch</option><option value="el">Ελληνικά</option><option value="gu">ગુજરાતી</option><option value="ht">Haitian Creole</option><option value="ha">Hausa</option><option value="haw">Hawaiian</option><option value="he">עברית</option><option value="hi">हिन्दी</option><option value="hmn">Hmong</option><option value="hu">Magyar</option><option value="is">Íslenska</option><option value="ig">Igbo</option><option value="id">Bahasa Indonesia</option><option value="ga">Gaeilge</option><option value="it">Italiano</option><option value="ja">日本語</option><option value="jv">Basa Jawa</option><option value="kn">ಕನ್ನಡ</option><option value="kk">Қазақша</option><option value="km">ខ្មែរ</option><option value="ko">한국어</option><option value="lo">ລາວ</option><option value="la">Latin</option><option value="lv">Latviešu</option><option value="lt">Lietuvių</option><option value="lb">Luxembourgish</option><option value="mk">Македонски</option><option value="ms">Bahasa Melayu</option><option value="ml">മലയാളം</option></select></div>
 </nav></header>
 <main class="wrap">
 <div class="intro"><div class="eyebrow" data-t="eyebrow">Personal website</div><h1>SyaoRanMC</h1><p data-t="intro">This website is a central place for information about my channels and projects. Use the sections below to find what you are looking for.</p></div>
@@ -43,10 +43,31 @@ footer{padding:25px 0 35px;color:var(--muted);font-size:12px;display:flex;justif
 <section id="contact"><h2 data-t="contactTitle">Contact</h2><p data-t="contactText">For questions or support, contact me by email.</p><div class="links"><a href="mailto:help.srmc@gmail.com">help.srmc@gmail.com</a><a href="https://github.com/syaoranmc" target="_blank" rel="noopener">GitHub →</a><a href="https://tiktok.com/@syaoranmc.official" target="_blank" rel="noopener">TikTok →</a><a href="https://facebook.com/syaoranmc.official" target="_blank" rel="noopener">Facebook →</a></div></section>
 </main>
 <footer class="wrap"><span>© SyaoRanMC</span><a href="/privacy.html" data-t="privacy">Privacy</a></footer>
+<div id="google_translate_element"></div>
 <script>
-const words={
-en:{navChannels:"Channels",navMusic:"Music",navMinecraft:"Minecraft",navSoftware:"Software",navContact:"Contact",eyebrow:"Personal website",intro:"This website is a central place for information about my channels and projects. Use the sections below to find what you are looking for.",channelsTitle:"YouTube channels",channelsText:"Each channel has its own information page and YouTube link.",details:"Channel information →",musicTitle:"Music",musicText:"Music-related releases and information.",musicPage:"Music page →",releases:"Releases →",minecraftText:"Minecraft projects and packs. Pack information, updates and downloads will be hosted on this website.",projectsText:"Projects and related content.",packsText:"Pack details, versions, changelogs and ZIP downloads.",openPage:"Open page →",softwareTitle:"Software & applications",softwareText:"Information about software projects.",softwarePage:"All software →",contactTitle:"Contact",contactText:"For questions or support, contact me by email.",privacy:"Privacy"},
-vi:{navChannels:"Kênh",navMusic:"Âm nhạc",navMinecraft:"Minecraft",navSoftware:"Phần mềm",navContact:"Liên hệ",eyebrow:"Website cá nhân",intro:"Website này tổng hợp thông tin về các kênh và dự án của mình. Bạn có thể chọn từng mục bên dưới để xem nội dung chi tiết.",channelsTitle:"Các kênh YouTube",channelsText:"Mỗi kênh có trang thông tin riêng và liên kết đến YouTube.",details:"Thông tin kênh →",musicTitle:"Âm nhạc",musicText:"Thông tin và các sản phẩm âm nhạc.",musicPage:"Trang âm nhạc →",releases:"Các sản phẩm →",minecraftText:"Các dự án và pack Minecraft. Thông tin, bản cập nhật và file tải pack sẽ được lưu trữ trên website này.",projectsText:"Các dự án và nội dung liên quan.",packsText:"Thông tin pack, phiên bản, lịch sử cập nhật và file ZIP.",openPage:"Mở trang →",softwareTitle:"Phần mềm & ứng dụng",softwareText:"Thông tin về các dự án phần mềm.",softwarePage:"Tất cả phần mềm →",contactTitle:"Liên hệ",contactText:"Nếu cần trao đổi hoặc hỗ trợ, bạn có thể liên hệ qua email.",privacy:"Quyền riêng tư"}};
-function setLang(lang){const l=lang==="vi"?"vi":"en";document.documentElement.lang=l;document.querySelectorAll("[data-t]").forEach(el=>{const v=words[l][el.dataset.t];if(v)el.textContent=v});document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===l)));try{localStorage.setItem("srmc-lang",l)}catch(e){}}
-document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));let lang="en";try{lang=localStorage.getItem("srmc-lang")||"en"}catch(e){}setLang(lang);
-</script></body></html>
+function googleTranslateElementInit(){
+  new google.translate.TranslateElement({
+    pageLanguage:'en',
+    includedLanguages:'af,sq,am,ar,hy,az,eu,be,bn,bs,bg,ca,ceb,zh-CN,zh-TW,co,hr,cs,da,nl,en,eo,et,fi,fr,fy,gl,ka,de,el,gu,ht,ha,haw,he,hi,hmn,hu,is,ig,id,ga,it,ja,jv,kn,kk,km,ko,lo,la,lv,lt,lb,mk,ms,ml,vi',
+    autoDisplay:false
+  },'google_translate_element');
+  const selector=document.querySelector('#google_translate_element select');
+  const custom=document.getElementById('languageSelect');
+  if(!selector||!custom)return;
+  const saved=localStorage.getItem('srmc-language')||'';
+  custom.value=saved;
+  if(saved){selector.value=saved;selector.dispatchEvent(new Event('change'));}
+  custom.addEventListener('change',()=>{
+    const lang=custom.value;
+    localStorage.setItem('srmc-language',lang);
+    selector.value=lang;
+    selector.dispatchEvent(new Event('change'));
+    if(!lang){
+      const reset= document.querySelector('.goog-te-combo');
+      if(reset){reset.value='';reset.dispatchEvent(new Event('change'));}
+      localStorage.removeItem('srmc-language');
+    }
+  });
+}
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script></body></html>
