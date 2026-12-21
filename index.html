@@ -11,20 +11,20 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
 a{color:inherit;text-decoration:none}.wrap{width:min(960px,calc(100% - 36px));margin:auto}
 header{position:sticky;top:0;background:var(--header);border-bottom:1px solid var(--line);z-index:5}
-nav{min-height:66px;display:flex;align-items:center;justify-content:space-between;position:relative}.brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:.08em;order:2}.brand img{width:28px;height:28px;object-fit:contain}.menu-wrap{position:relative;order:1}.menu-button{width:40px;height:40px;border:1px solid var(--line);border-radius:8px;background:var(--menu);color:var(--text);display:grid;place-content:center;gap:5px;cursor:pointer}.menu-button span{display:block;width:18px;height:2px;background:currentColor;border-radius:2px}.menu-panel{display:none;position:absolute;left:0;top:48px;width:230px;padding:10px;background:var(--menu);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px #0009;z-index:10}.menu-panel.open{display:block}.menu-panel>a{display:block;padding:9px 10px;color:var(--text);font-size:14px;border-radius:6px}.menu-panel>a:hover{background:var(--menu-hover);color:var(--text)}.menu-divider{height:1px;background:var(--line);margin:7px 0}.language{position:relative;padding:4px 8px 8px}.language label{display:block;color:var(--muted);font-size:12px;margin:2px 2px 6px}.language select{width:100%;background:var(--control);color:var(--control-text);border:1px solid var(--line);border-radius:7px;padding:9px;font:13px system-ui;cursor:pointer}#google_translate_element{display:none!important}.goog-te-banner-frame,.skiptranslate{display:none!important}body{top:0!important}
+nav{min-height:66px;display:flex;align-items:center;justify-content:space-between;position:relative}.brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:.08em;white-space:nowrap}.brand img{width:28px;height:28px;object-fit:contain}.menu-wrap{position:relative;order:1}.menu-button{width:40px;height:40px;border:1px solid var(--line);border-radius:8px;background:var(--menu);color:var(--text);display:grid;place-content:center;gap:5px;cursor:pointer}.menu-button span{display:block;width:18px;height:2px;background:currentColor;border-radius:2px}.menu-panel{display:none;position:absolute;left:0;top:48px;width:230px;padding:10px;background:var(--menu);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px #0009;z-index:10}.menu-panel.open{display:block}.menu-panel>a{display:block;padding:9px 10px;color:var(--text);font-size:14px;border-radius:6px}.menu-panel>a:hover{background:var(--menu-hover);color:var(--text)}.menu-divider{height:1px;background:var(--line);margin:7px 0}.language{position:relative;padding:4px 8px 8px}.header-tools{display:flex;align-items:center;gap:8px;order:2}.header-tools .language{padding:0}.header-tools .language label{margin:0 0 2px}.header-tools select{min-width:90px}.language label{display:block;color:var(--muted);font-size:12px;margin:2px 2px 6px}.language select{width:100%;background:var(--control);color:var(--control-text);border:1px solid var(--line);border-radius:7px;padding:9px;font:13px system-ui;cursor:pointer}#google_translate_element{display:none!important}.goog-te-banner-frame,.skiptranslate{display:none!important}body{top:0!important}
 main{padding-bottom:30px}.intro{padding:76px 0 54px;border-bottom:1px solid var(--line)}.eyebrow{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
 h1{font-size:clamp(36px,7vw,58px);line-height:1.08;letter-spacing:-.045em;margin:12px 0} .intro p{max-width:660px;color:var(--muted);margin:0}
 section{padding:43px 0;border-bottom:1px solid var(--line)}h2{font-size:23px;letter-spacing:-.02em;margin:0 0 7px}section>div>p{color:var(--muted);margin:0 0 20px;font-size:14px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.item{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:18px;min-height:130px;display:flex;flex-direction:column}.item h3{font-size:16px;margin:0 0 4px;text-align:center}.item{justify-content:center;text-align:center}.item p{font-size:13px;color:var(--muted);margin:0 0 12px}.item span{font-size:12px;color:var(--link);margin-top:auto}
 .links{display:flex;flex-wrap:wrap;gap:10px}.detail-link{display:inline-block;margin-top:5px;color:var(--link);font-size:13px;text-decoration:underline;text-decoration-color:var(--link-border);text-underline-offset:4px}.links a{border:1px solid var(--link-border);background:var(--link-bg);padding:8px 12px;border-radius:8px;font-size:13px;color:var(--link);font-weight:600}
 footer{padding:25px 0 35px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px}
-@media(max-width:700px){nav{padding:10px 0}.grid{grid-template-columns:1fr}.intro{padding:55px 0 40px}section{padding:34px 0}footer{display:block}}
+@media(max-width:700px){nav{padding:10px 0}.header-tools{gap:5px}.header-tools .language select{min-width:70px;padding:6px 3px}.header-tools .language label{font-size:10px}.brand{font-size:12px}.brand img{width:23px;height:23px}.grid{grid-template-columns:1fr}.intro{padding:55px 0 40px}section{padding:34px 0}footer{display:block}}
 :root[data-theme="light"]{color-scheme:light;--bg:#fff;--panel:#f5f5f5;--line:#ddd;--text:#171717;--muted:#666;--header:rgba(255,255,255,.94);--menu:#fff;--menu-hover:#eee;--control:#fff;--control-text:#171717;--link:#666;--link-bg:#e8e8e8;--link-border:#c8c8c8;--button:#fff;--button-text:#171717}
 :root[data-theme="dark"]{color-scheme:dark;--bg:#0a0a0a;--panel:#121212;--line:#292929;--text:#eee;--muted:#aaa;--header:rgba(10,10,10,.94);--menu:#121212;--menu-hover:#222;--control:#0a0a0a;--control-text:#eee;--link:#bdbdbd;--link-bg:#303030;--link-border:#555;--button:#121212;--button-text:#eee}
 </style></head>
 <body>
 <header><nav class="wrap">
-<div class="menu-wrap"><button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span></span><span></span><span></span></button><div class="menu-panel" id="menuPanel"><a href="#about" data-t="navAbout">About</a><a href="#channels" data-t="navChannels">Channels</a><a href="#music" data-t="navMusic">Music</a><a href="#minecraft" data-t="navMinecraft">Minecraft</a><a href="#software" data-t="navSoftware">Software</a><a href="#contact" data-t="navContact">Contact</a><div class="menu-divider"></div><div class="language"><label for="themeSelect">Appearance</label><select id="themeSelect" aria-label="Appearance"><option value="light">Light</option><option value="dark">Dark</option></select></div><div class="language"><label for="languageSelect">Language</label><select id="languageSelect" aria-label="Language"><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="es">Español</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pt">Português</option><option value="sv">Svenska</option><option value="no">Norsk</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh-CN">简体中文</option></select></div></div></div><a class="brand" href="/"><img src="logo_srmc.png" alt=""><span>SyaoRanMC</span></a>
+<div class="menu-wrap"><button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span></span><span></span><span></span></button><div class="menu-panel" id="menuPanel"><a href="#about" data-t="navAbout">About</a><a href="#channels" data-t="navChannels">Channels</a><a href="#music" data-t="navMusic">Music</a><a href="#minecraft" data-t="navMinecraft">Minecraft</a><a href="#software" data-t="navSoftware">Software</a><a href="#contact" data-t="navContact">Contact</a><div class="menu-divider"></div></div></div><div class="header-tools"><div class="language"><label for="languageSelect" data-i18n="language">Language</label><select id="languageSelect"><option value="en">English</option><option value="vi">Tiếng Việt</option></select></div><div class="language"><label for="themeSelect" data-i18n="appearance">Appearance</label><select id="themeSelect"><option value="light" data-i18n="light">Light</option><option value="dark" data-i18n="dark">Dark</option></select></div><a class="brand" href="/"><img src="logo_srmc.png" alt=""><span>SyaoRanMC</span></a></div>
 </nav></header>
 <main class="wrap">
 <div class="intro"><div class="eyebrow" data-t="eyebrow">Personal website</div><h1>SyaoRanMC</h1><p data-t="intro">This website is a central place for information about my channels and projects. Use the sections below to find what you are looking for.</p></div>
@@ -35,50 +35,16 @@ footer{padding:25px 0 35px;color:var(--muted);font-size:12px;display:flex;justif
 <a class="item" href="/channels/game.html"><h3>SRMC Game</h3></a>
 </div></section>
 <section id="music"><h2 data-t="musicTitle">Music</h2><p data-t="musicText">Music-related releases and information.</p><div class="links"><a href="/music/" data-t="musicPage">Music page</a><a href="/music/releases/" data-t="releases">Releases</a><a href="/channels/music.html">SRMC Music</a></div></section>
-<section id="minecraft"><h2>Minecraft</h2><p data-t="minecraftText">Minecraft projects and packs. Pack information, updates and downloads will be hosted on this website.</p><div class="grid">
-<a class="item" href="/minecraft/projects/"><h3>Minecraft Projects</h3><p data-t="projectsText">Projects and related content.</p></a>
-<a class="item" href="/minecraft/packs/"><h3>Minecraft Packs</h3><p data-t="packsText">Pack details, versions, changelogs and ZIP downloads.</p></a>
+<section id="minecraft"><h2 data-i18n="navMinecraft">Minecraft</h2><p data-t="minecraftText">Minecraft projects and packs. Pack information, updates and downloads will be hosted on this website.</p><div class="grid">
+<a class="item" href="/minecraft/projects/"><h3 data-i18n="projectsTitle">Minecraft Projects</h3><p data-t="projectsText">Projects and related content.</p></a>
+<a class="item" href="/minecraft/packs/"><h3 data-i18n="packsTitle">Minecraft Packs</h3><p data-t="packsText">Pack details, versions, changelogs and ZIP downloads.</p></a>
 </div></section>
 <section id="software"><h2 data-t="softwareTitle">Software & applications</h2><p data-t="softwareText">Information about software projects.</p><div class="links"><a href="/software/shadow-drop/">Shadow Drop</a><a href="/software/" data-t="softwarePage">All software</a></div></section>
 <section id="contact"><h2 data-t="contactTitle">Contact</h2><p data-t="contactText">Email me only if you have an issue.</p><div class="links"><a href="mailto:help.srmc@gmail.com">help.srmc@gmail.com</a></div></section>
 </main>
 <footer class="wrap"><span>© SyaoRanMC</span><a href="/privacy.html" data-t="privacy">Privacy</a></footer>
-<div id="google_translate_element"></div>
-<script>
-function googleTranslateElementInit(){
-  new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,vi,fr,de,es,it,nl,pt,sv,no,da,fi,ja,ko,zh-CN',autoDisplay:false},'google_translate_element');
-  const languageSelect=document.getElementById('languageSelect');
-  const savedLanguage=localStorage.getItem('srmc-language')||'en';
-  languageSelect.value=savedLanguage;
-  function connectTranslator(){
-    const combo=document.querySelector('#google_translate_element select.goog-te-combo');
-    if(!combo)return false;
-    if(!languageSelect.dataset.connected){
-      languageSelect.dataset.connected='true';
-      languageSelect.addEventListener('change',()=>{
-        const lang=languageSelect.value;
-        localStorage.setItem('srmc-language',lang);
-        if(lang==='en'){
-          document.cookie='googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
-          location.reload();
-          return;
-        }
-        combo.value=lang;
-        combo.dispatchEvent(new Event('change',{bubbles:true}));
-      });
-      if(savedLanguage!=='en'){
-        combo.value=savedLanguage;
-        combo.dispatchEvent(new Event('change',{bubbles:true}));
-      }
-    }
-    return true;
-  }
-  if(!connectTranslator()){
-    const observer=new MutationObserver(()=>{if(connectTranslator())observer.disconnect();});
-    observer.observe(document.getElementById('google_translate_element'),{childList:true,subtree:true});
-  }
-}
-</script>
+
+
 <script>
 const menuButton=document.getElementById('menuButton');
 const menuPanel=document.getElementById('menuPanel');
@@ -94,4 +60,5 @@ function applyTheme(theme){
 applyTheme(savedTheme);
 themeSelect.addEventListener('change',()=>{localStorage.setItem('srmc-theme',themeSelect.value);applyTheme(themeSelect.value);});
 </script>
-<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script></body></html>
+<script src="/assets/js/site-settings.js"></script>
+</body></html>
