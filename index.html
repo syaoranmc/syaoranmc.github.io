@@ -10,22 +10,18 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
 a{color:inherit;text-decoration:none}.wrap{width:min(960px,calc(100% - 36px));margin:auto}
 header{position:sticky;top:0;background:#0a0a0aee;border-bottom:1px solid var(--line);z-index:5}
-nav{min-height:66px;display:flex;align-items:center;gap:22px}.brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:.08em;margin-right:auto}
-.brand img{width:28px;height:28px;object-fit:contain}nav a:not(.brand){font-size:13px;color:var(--muted)}nav a:hover{color:white}
-.language{margin-left:auto;position:relative}.language select{appearance:none;background:#121212;color:#eee;border:1px solid var(--line);border-radius:8px;padding:9px 30px 9px 11px;font:13px system-ui;cursor:pointer;max-width:155px}.language:after{content:"⌄";position:absolute;right:11px;top:6px;color:#aaa;pointer-events:none}#google_translate_element{display:none!important}.goog-te-banner-frame,.skiptranslate{display:none!important}body{top:0!important}
+nav{min-height:66px;display:flex;align-items:center;justify-content:space-between;position:relative}.brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:.08em;order:2}.brand img{width:28px;height:28px;object-fit:contain}.menu-wrap{position:relative;order:1}.menu-button{width:40px;height:40px;border:1px solid var(--line);border-radius:8px;background:#121212;color:#eee;display:grid;place-content:center;gap:5px;cursor:pointer}.menu-button span{display:block;width:18px;height:2px;background:currentColor;border-radius:2px}.menu-panel{display:none;position:absolute;left:0;top:48px;width:230px;padding:10px;background:#121212;border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px #0009;z-index:10}.menu-panel.open{display:block}.menu-panel>a{display:block;padding:9px 10px;color:#ddd;font-size:14px;border-radius:6px}.menu-panel>a:hover{background:#222;color:white}.menu-divider{height:1px;background:var(--line);margin:7px 0}.language{position:relative;padding:4px 8px 8px}.language label{display:block;color:var(--muted);font-size:12px;margin:2px 2px 6px}.language select{width:100%;background:#0a0a0a;color:#eee;border:1px solid var(--line);border-radius:7px;padding:9px;font:13px system-ui;cursor:pointer}#google_translate_element{display:none!important}.goog-te-banner-frame,.skiptranslate{display:none!important}body{top:0!important}
 main{padding-bottom:30px}.intro{padding:76px 0 54px;border-bottom:1px solid var(--line)}.eyebrow{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
 h1{font-size:clamp(36px,7vw,58px);line-height:1.08;letter-spacing:-.045em;margin:12px 0} .intro p{max-width:660px;color:var(--muted);margin:0}
 section{padding:43px 0;border-bottom:1px solid var(--line)}h2{font-size:23px;letter-spacing:-.02em;margin:0 0 7px}section>div>p{color:var(--muted);margin:0 0 20px;font-size:14px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.item{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:18px;min-height:130px;display:flex;flex-direction:column}.item h3{font-size:16px;margin:0 0 4px}.item p{font-size:13px;color:var(--muted);margin:0 0 12px}.item span{font-size:12px;color:#ddd;margin-top:auto}
 .links{display:flex;flex-wrap:wrap;gap:10px}.links a{border:1px solid var(--line);padding:8px 12px;border-radius:8px;font-size:13px;color:#ddd}
 footer{padding:25px 0 35px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px}
-@media(max-width:700px){nav{gap:12px;flex-wrap:wrap;padding:12px 0}.brand{width:calc(100% - 100px)}nav a:not(.brand){order:3}.grid{grid-template-columns:1fr}.intro{padding:55px 0 40px}section{padding:34px 0}footer{display:block}}
+@media(max-width:700px){nav{padding:10px 0}.grid{grid-template-columns:1fr}.intro{padding:55px 0 40px}section{padding:34px 0}footer{display:block}}
 </style></head>
 <body>
 <header><nav class="wrap">
-<a class="brand" href="/"><img src="logo_srmc.png" alt=""><span>SyaoRanMC</span></a>
-<a href="#channels" data-t="navChannels">Channels</a><a href="#music" data-t="navMusic">Music</a><a href="#minecraft" data-t="navMinecraft">Minecraft</a><a href="#software" data-t="navSoftware">Software</a><a href="#contact" data-t="navContact">Contact</a>
-<div class="language"><select id="languageSelect" aria-label="Language"><option value="">Language</option><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="af">Afrikaans</option><option value="sq">Albanian</option><option value="am">Amharic</option><option value="ar">العربية</option><option value="hy">Armenian</option><option value="az">Azerbaijani</option><option value="eu">Basque</option><option value="be">Belarusian</option><option value="bn">বাংলা</option><option value="bs">Bosnian</option><option value="bg">Български</option><option value="ca">Català</option><option value="ceb">Cebuano</option><option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="co">Corsican</option><option value="hr">Hrvatski</option><option value="cs">Čeština</option><option value="da">Dansk</option><option value="nl">Nederlands</option><option value="eo">Esperanto</option><option value="et">Eesti</option><option value="fi">Suomi</option><option value="fr">Français</option><option value="fy">Frisian</option><option value="gl">Galego</option><option value="ka">ქართული</option><option value="de">Deutsch</option><option value="el">Ελληνικά</option><option value="gu">ગુજરાતી</option><option value="ht">Haitian Creole</option><option value="ha">Hausa</option><option value="haw">Hawaiian</option><option value="he">עברית</option><option value="hi">हिन्दी</option><option value="hmn">Hmong</option><option value="hu">Magyar</option><option value="is">Íslenska</option><option value="ig">Igbo</option><option value="id">Bahasa Indonesia</option><option value="ga">Gaeilge</option><option value="it">Italiano</option><option value="ja">日本語</option><option value="jv">Basa Jawa</option><option value="kn">ಕನ್ನಡ</option><option value="kk">Қазақша</option><option value="km">ខ្មែរ</option><option value="ko">한국어</option><option value="lo">ລາວ</option><option value="la">Latin</option><option value="lv">Latviešu</option><option value="lt">Lietuvių</option><option value="lb">Luxembourgish</option><option value="mk">Македонски</option><option value="ms">Bahasa Melayu</option><option value="ml">മലയാളം</option></select></div>
+<div class="menu-wrap"><button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span></span><span></span><span></span></button><div class="menu-panel" id="menuPanel"><a href="#channels" data-t="navChannels">Channels</a><a href="#music" data-t="navMusic">Music</a><a href="#minecraft" data-t="navMinecraft">Minecraft</a><a href="#software" data-t="navSoftware">Software</a><a href="#contact" data-t="navContact">Contact</a><div class="menu-divider"></div><div class="language"><label for="languageSelect">Language</label><select id="languageSelect" aria-label="Language"><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="es">Español</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pt">Português</option><option value="sv">Svenska</option><option value="no">Norsk</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh-CN">简体中文</option></select></div></div></div><a class="brand" href="/"><img src="logo_srmc.png" alt=""><span>SyaoRanMC</span></a>
 </nav></header>
 <main class="wrap">
 <div class="intro"><div class="eyebrow" data-t="eyebrow">Personal website</div><h1>SyaoRanMC</h1><p data-t="intro">This website is a central place for information about my channels and projects. Use the sections below to find what you are looking for.</p></div>
@@ -40,7 +36,7 @@ footer{padding:25px 0 35px;color:var(--muted);font-size:12px;display:flex;justif
 <a class="item" href="/minecraft/packs/"><h3>Minecraft Packs</h3><p data-t="packsText">Pack details, versions, changelogs and ZIP downloads.</p><span data-t="openPage">Open page →</span></a>
 </div></section>
 <section id="software"><h2 data-t="softwareTitle">Software & applications</h2><p data-t="softwareText">Information about software projects.</p><div class="links"><a href="/software/shadow-drop/">Shadow Drop →</a><a href="/software/" data-t="softwarePage">All software →</a></div></section>
-<section id="contact"><h2 data-t="contactTitle">Contact</h2><p data-t="contactText">For questions or support, contact me by email.</p><div class="links"><a href="mailto:help.srmc@gmail.com">help.srmc@gmail.com</a><a href="https://github.com/syaoranmc" target="_blank" rel="noopener">GitHub →</a><a href="https://tiktok.com/@syaoranmc.official" target="_blank" rel="noopener">TikTok →</a><a href="https://facebook.com/syaoranmc.official" target="_blank" rel="noopener">Facebook →</a></div></section>
+<section id="contact"><h2 data-t="contactTitle">Contact</h2><p data-t="contactText">Email me only if you have an issue.</p><div class="links"><a href="mailto:help.srmc@gmail.com">help.srmc@gmail.com</a></div></section>
 </main>
 <footer class="wrap"><span>© SyaoRanMC</span><a href="/privacy.html" data-t="privacy">Privacy</a></footer>
 <div id="google_translate_element"></div>
@@ -48,26 +44,28 @@ footer{padding:25px 0 35px;color:var(--muted);font-size:12px;display:flex;justif
 function googleTranslateElementInit(){
   new google.translate.TranslateElement({
     pageLanguage:'en',
-    includedLanguages:'af,sq,am,ar,hy,az,eu,be,bn,bs,bg,ca,ceb,zh-CN,zh-TW,co,hr,cs,da,nl,en,eo,et,fi,fr,fy,gl,ka,de,el,gu,ht,ha,haw,he,hi,hmn,hu,is,ig,id,ga,it,ja,jv,kn,kk,km,ko,lo,la,lv,lt,lb,mk,ms,ml,vi',
+    includedLanguages:'en,vi,fr,de,es,it,nl,pt,sv,no,da,fi,ja,ko,zh-CN',
     autoDisplay:false
   },'google_translate_element');
   const selector=document.querySelector('#google_translate_element select');
   const custom=document.getElementById('languageSelect');
   if(!selector||!custom)return;
-  const saved=localStorage.getItem('srmc-language')||'';
+  const saved=localStorage.getItem('srmc-language')||'en';
   custom.value=saved;
-  if(saved){selector.value=saved;selector.dispatchEvent(new Event('change'));}
+  if(saved!=='en'){selector.value=saved;selector.dispatchEvent(new Event('change'));}
   custom.addEventListener('change',()=>{
     const lang=custom.value;
     localStorage.setItem('srmc-language',lang);
     selector.value=lang;
     selector.dispatchEvent(new Event('change'));
-    if(!lang){
-      const reset= document.querySelector('.goog-te-combo');
-      if(reset){reset.value='';reset.dispatchEvent(new Event('change'));}
-      localStorage.removeItem('srmc-language');
-    }
+    if(lang==='en'){location.reload();}
   });
 }
+</script>
+<script>
+const menuButton=document.getElementById("menuButton");const menuPanel=document.getElementById("menuPanel");
+menuButton.addEventListener("click",()=>{const open=menuPanel.classList.toggle("open");menuButton.setAttribute("aria-expanded",String(open));menuButton.setAttribute("aria-label",open?"Close menu":"Open menu");});
+menuPanel.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{menuPanel.classList.remove("open");menuButton.setAttribute("aria-expanded","false");menuButton.setAttribute("aria-label","Open menu");}));
+document.addEventListener("click",e=>{if(!e.target.closest(".menu-wrap")){menuPanel.classList.remove("open");menuButton.setAttribute("aria-expanded","false");menuButton.setAttribute("aria-label","Open menu");}});
 </script>
 <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script></body></html>
